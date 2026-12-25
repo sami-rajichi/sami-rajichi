@@ -1,28 +1,27 @@
-<h1 align="center">Hi , I'm Sami RAJICHI <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35"></h1>
-<p align="center">
-  <a href="https://github.com/DenverCoder1/readme-typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=lato&size=25&duration=5000&color=F7BB3F&center=true&lines=Computer+Science+Graduate;Generative+AI+Enthusiast;Data+Scientist;Dynamic+and+detail-oriented"></a>
-</p>
+# Hi, I'm Sami
 
-## <picture> <img src = "https://github.com/sami-rajichi/sami-rajichi/blob/main/Images/about_me.gif?raw=true" width = 50px>  </picture> About me
+I'm an AI engineer. I build software that reads documents, sees through a camera or listens to a voice, and I take it from the first idea to something people can open and use.
 
-<picture> <img align="right" src="https://github.com/sami-rajichi/sami-rajichi/blob/main/Images/Right_Side.gif?raw=true" width = 250px></picture>
+Most of my work is agents that finish a real task, and assistants that answer from your own documents and show where the answer comes from. I care about accessible tools, because I use them every day.
 
-- :school: I am a Master's graduate in Data Science from the [Higher Institute of Computer Science of Mahdia - ISIMa](https://isima.rnu.tn)
-- 💻 Despite living with a severe mobility disability, I overcame challenges to excel academically, graduating top of my class in Software Engineering and Information Systems.
-- :accessibility: With a passion for innovation, I specialize in bridging accessibility and technology, using cutting-edge tools in AI and data science to make impactful solutions.
-<br>
+## Selected work
 
-## <picture> <img src="https://github.com/7oSkaaa/7oSkaaa/blob/main/Images/Connect-with-me.gif?raw=true" width="100px"> </picture> Connect with me
-<p align="center">
-    <a href="mailto:semi.rajichi@gmail.com" title="Gmail"><img src="https://img.shields.io/badge/gmail-%23F05033.svg?style=for-the-badge&logo=gmail&logoColor=white"/></a>  
-    <a href="https://www.linkedin.com/in/sami-rajichi/" title="LinkedIn"><img src="https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white"/></a>  
-</p>
+| Project | What it does | Made with |
+| :-- | :-- | :-- |
+| [**KeyXtend**](https://github.com/sami-rajichi/KeyXtend) | A keyboard and a mouse in one, on your screen, all with one click. Free for Windows and Linux, with a [guidebook](https://sami-rajichi.github.io/KeyXtend/) in English, French and Arabic. | Rust, Qt |
+| [**Solar Cell Agentic RAG**](https://github.com/sami-rajichi/solar-cell-agentic-rag) | You ask about technical PDF datasheets. An agent finds the answer in their text, tables and pictures, and names its sources. | LangGraph, ChromaDB, FastAPI |
+| [**Multi-Source RAG Chatbot**](https://github.com/sami-rajichi/Multi-Source-RAG-Chatbot) | For each question it decides whether to search its documents, search the web or answer by itself, and it tells you which. [Watch it](https://youtu.be/TNGW4eHvOlE). | LangGraph, ChromaDB, Streamlit |
+| [**Live Audio Capture**](https://github.com/sami-rajichi/live_audio_capture) | A [Python package](https://pypi.org/project/live-audio-capture/) that records from the microphone, notices when somebody speaks and cleans up the noise. | Python, FFmpeg |
+| [**Banknote Detector**](https://github.com/sami-rajichi/banknote-detector) | Recognises banknotes in a live camera picture. | PyTorch, YOLO11 |
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif"><h3 align="center">Statistics</h3>
-<div align="center">
-<img align="center" src="http://github-profile-summary-cards.vercel.app/api/cards/stats?username=sami-rajichi&theme=2077" height="180em" />
-<img align="center" src="http://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=sami-rajichi&theme=2077" height="180em" />
-<img align="center" src="http://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=sami-rajichi&theme=2077" height="180em" />
-<img align="center" src="http://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=sami-rajichi&theme=2077" height="180em" />
-<img align="center" src="http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=sami-rajichi&theme=2077" height="180em" />
-</div>
+## What I work with
+
+- **Agents and language models:** LangGraph, LangChain, Hugging Face, Ollama, retrieval (RAG), fine-tuning
+- **Vision and speech:** PyTorch, YOLO, OpenCV, Whisper
+- **Getting it to people:** Python, FastAPI, Django, Docker, GitHub Actions
+
+## Background
+
+I have a master's degree in data science and a bachelor's degree in software engineering, both finished first in my class. As a student I led the Google Developer Student Club of Mahdia, which came first in Tunisia and third in the Middle East and North Africa.
+
+I speak Arabic, English and French. You can reach me on [LinkedIn](https://www.linkedin.com/in/sami-rajichi/).
